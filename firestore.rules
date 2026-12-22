@@ -1,0 +1,28 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /artifacts/{appId}/public/data {
+      function isAdmin() { return request.auth != null && request.auth.token.admin == true; }
+      function signedIn() { return request.auth != null; }
+
+      // Orders: customers read only their own; every write goes through Cloud Functions.
+      match /orders/{id} {
+        allow read: if isAdmin() || (signedIn() && resource.data.uid == request.auth.uid);
+        allow write: if false;
+      }
+      // Menu, specials, settings (incl. delivery slabs): public read, admin write.
+      match /menu_items/{id}       { allow read: if true; allow write: if isAdmin(); }
+      match /todays_specials/{id}  { allow read: if true; allow write: if isAdmin(); }
+      match /restaurant_settings/{id} { allow read: if true; allow write: if isAdmin(); }
+      // Loyalty is credited by the server when an order is delivered.
+      match /loyalty_members/{id}  { allow read: if signedIn(); allow create, update: if isAdmin() || (signedIn() && request.resource.data.phone == id); allow delete: if isAdmin(); }
+      match /customer_feedback/{id} { allow read: if true; allow create: if signedIn(); allow update, delete: if isAdmin(); }
+      match /table_reservations/{id} {
+        allow read: if isAdmin() || (signedIn() && resource.data.uid == request.auth.uid);
+        allow create: if signedIn(); allow update, delete: if isAdmin();
+      }
+      match /marketing_leads/{id}  { allow read: if isAdmin(); allow create: if signedIn(); allow update, delete: if isAdmin(); }
+      match /festival_campaigns/{id} { allow read, write: if isAdmin(); }
+    }
+  }
+}

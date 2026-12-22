@@ -1,0 +1,29 @@
+{
+  "name": "olive-restaurant-backend",
+  "version": "1.0.0",
+  "description": "Express + SQLite backend for the Olive Restaurant website",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "init-db": "node database/init.js",
+    "seed": "node database/seed.js",
+    "reset-db": "node database/init.js --reset && node database/seed.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "razorpay": "^2.9.8"
+  }
+}

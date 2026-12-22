@@ -1,0 +1,153 @@
+{
+  "menu": [
+    {
+      "id": "m1",
+      "name": "Olive Special Chicken Dum Biryani",
+      "category": "Biryani",
+      "price": 290,
+      "isVeg": false,
+      "description": "Aromatic long-grain basmati rice slow-cooked in a sealed handi with tender marinated chicken, saffron, and Vizag's signature coastal spices.",
+      "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "m2",
+      "name": "Ghee Roast Masala Dosa",
+      "category": "South Indian",
+      "price": 120,
+      "isVeg": true,
+      "description": "Crispy golden fermented rice crepe roasted with pure cow ghee, stuffed with spiced potato masala, served with coconut chutney and piping hot sambar.",
+      "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "m3",
+      "name": "Paneer Butter Masala",
+      "category": "North Indian",
+      "price": 240,
+      "isVeg": true,
+      "description": "Soft cottage cheese cubes simmered in a rich, velvety tomato, cashew, and cream gravy infused with kasuri methi.",
+      "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "m4",
+      "name": "Andhra Chilli Chicken",
+      "category": "Starters",
+      "price": 260,
+      "isVeg": false,
+      "description": "Fiery boneless chicken pieces tossed with fresh green chillies, curry leaves, crushed black pepper, and garlic.",
+      "image": "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "m5",
+      "name": "Schezwan Hakka Noodles",
+      "category": "Chinese",
+      "price": 190,
+      "isVeg": true,
+      "description": "Wok-tossed noodles with crisp bell peppers, cabbage, carrots, spring onions, and house-made smoky Schezwan sauce.",
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "m6",
+      "name": "Mutton Fry Piece Biryani",
+      "category": "Biryani",
+      "price": 360,
+      "isVeg": false,
+      "description": "Succulent pan-roasted mutton pieces layered over fragrant spiced biryani rice, served with mirchi ka salan and raita.",
+      "image": "https://images.unsplash.com/photo-1642821373181-696a54913e93?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "m7",
+      "name": "Butter Naan & Dal Makhani Combo",
+      "category": "Main Course",
+      "price": 230,
+      "isVeg": true,
+      "description": "Slow-cooked black lentils simmered overnight with butter and cream, paired with two soft tandoori butter naans.",
+      "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "m8",
+      "name": "Crispy Corn Salt & Pepper",
+      "category": "Starters",
+      "price": 180,
+      "isVeg": true,
+      "description": "Golden fried sweet corn kernels tossed with finely chopped onions, bell peppers, and aromatic Chinese spices.",
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "m9",
+      "name": "South Indian Filter Coffee",
+      "category": "Beverages",
+      "price": 60,
+      "isVeg": true,
+      "description": "Traditional Chikmagalur decoction coffee frothed with farm-fresh boiled milk, served in a classic brass davara tumbler.",
+      "image": "https://images.unsplash.com/photo-1596952954288-16862d37405b?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "m10",
+      "name": "Apricot Delight (Khubani Ka Meetha)",
+      "category": "Desserts",
+      "price": 140,
+      "isVeg": true,
+      "description": "Rich stewed apricot compote layered with smooth vanilla custard and topped with roasted almonds.",
+      "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "specials": [
+    {
+      "id": "sp1",
+      "title": "Royal Vizag Seafood & Biryani Platter",
+      "originalPrice": 540,
+      "specialPrice": 429,
+      "tag": "Chef's Signature Deal",
+      "active": true,
+      "description": "Includes Chicken Dum Biryani (Full), Apollo Fish Starter (Half), 2 Gulab Jamuns, and Mint Chaas.",
+      "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "sp2",
+      "title": "Executive North Indian Thali",
+      "originalPrice": 280,
+      "specialPrice": 219,
+      "tag": "Lunch Special (12 PM - 4 PM)",
+      "active": true,
+      "description": "Paneer Tikka Masala, Dal Tadka, Jeera Rice, 2 Butter Rotis, Papad, Pickle, Salad & Sweet.",
+      "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "openingHours": [
+    {
+      "day": "Monday",
+      "hours": "7:00 AM – 11:00 PM",
+      "isOpen": true
+    },
+    {
+      "day": "Tuesday",
+      "hours": "7:00 AM – 11:00 PM",
+      "isOpen": true
+    },
+    {
+      "day": "Wednesday",
+      "hours": "7:00 AM – 11:00 PM",
+      "isOpen": true
+    },
+    {
+      "day": "Thursday",
+      "hours": "7:00 AM – 11:00 PM",
+      "isOpen": true
+    },
+    {
+      "day": "Friday",
+      "hours": "7:00 AM – 11:00 PM",
+      "isOpen": true
+    },
+    {
+      "day": "Saturday",
+      "hours": "7:00 AM – 11:00 PM",
+      "isOpen": true
+    },
+    {
+      "day": "Sunday",
+      "hours": "7:00 AM – 11:00 PM",
+      "isOpen": true
+    }
+  ]
+}
